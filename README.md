@@ -4,8 +4,6 @@ A mobile-first, browser-local 3D life simulation RPG set in Cloverfield. Start a
 
 **Play now:** [little-town-life.vercel.app](https://little-town-life.vercel.app/)
 
-[![CI](https://github.com/DarrenSatt/little-town-life/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DarrenSatt/little-town-life/actions/workflows/ci.yml)
-
 ## Source code
 
 Download [Little-Town-Life-source.zip](https://github.com/DarrenSatt/little-town-life/raw/refs/heads/main/Little-Town-Life-source.zip) and extract its contents into a folder. The archive preserves the complete project directory structure and includes the Next.js app, game systems, original procedural 3D assets, tests, documentation and configuration. It does not include secrets, installed dependencies or build output.
